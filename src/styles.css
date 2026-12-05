@@ -1,0 +1,62 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090b16;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #a78bfa, #67e8f9);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 rounded-xl
+  bg-gradient-to-r from-violet-500 to-indigo-500
+  px-4 py-2.5 text-sm font-bold text-white
+  shadow-lg transition hover:brightness-110;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center gap-2 rounded-xl
+  border border-white/10 bg-white/[0.04]
+  px-4 py-2.5 text-sm font-semibold
+  text-slate-200 transition;
+}
+
+.field {
+  @apply rounded-xl border border-white/10
+  bg-white/[0.04] px-4 py-3 text-sm
+  text-white outline-none placeholder:text-slate-600
+  focus:border-violet-400;
+}
+
+.panel {
+  @apply rounded-2xl border border-white/10
+  bg-panel/90;
+}
+
+.eyebrow {
+  @apply text-xs font-bold tracking-[.2em]
+  text-cyan-300;
+}
+
+.section-title {
+  @apply mt-2 text-3xl font-black tracking-tight md:text-4xl;
+}
